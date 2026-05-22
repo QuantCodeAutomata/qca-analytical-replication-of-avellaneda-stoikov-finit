@@ -1,0 +1,7 @@
+gamma,strategy,spread,mean_pnl,std_pnl,mean_inventory,std_inventory
+0.01,inventory_primary,1.349,68.0489,8.8335,-0.178,5.0987
+0.01,symmetric_primary,1.349,67.8117,13.5336,-0.509,8.6366
+0.1,inventory_primary,1.4918,64.8053,6.5388,-0.143,2.9518
+0.1,symmetric_primary,1.4918,67.3551,13.1727,-0.461,8.4437
+0.5,inventory_primary,2.1557,48.5007,6.0268,-0.018,2.0332
+0.5,symmetric_primary,2.1557,57.9937,11.483,-0.398,7.0743

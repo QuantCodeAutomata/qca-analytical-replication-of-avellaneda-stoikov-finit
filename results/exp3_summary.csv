@@ -1,0 +1,7 @@
+gamma,strategy,spread,mean_pnl,std_pnl,mean_inventory,std_inventory
+0.01,inventory_audit,1.3289,68.0446,8.8557,-0.168,5.1209
+0.01,symmetric_audit,1.3289,67.9206,13.5755,-0.467,8.7206
+0.1,inventory_audit,1.2908,64.2026,6.0453,-0.14,2.9771
+0.1,symmetric_audit,1.2908,67.9002,13.6419,-0.469,8.7637
+0.5,inventory_audit,1.1507,24.0846,5.1707,-0.005,2.0315
+0.5,symmetric_audit,1.1507,67.0371,13.8581,-0.421,8.9468
